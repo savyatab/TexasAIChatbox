@@ -1,0 +1,24 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "How are you?", "Good morning", "Good evening"],
+      "responses": ["Hello!", "Hi there, how can I assist you?", "Greetings!"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you later", "Goodbye", "Catch you later"],
+      "responses": ["Goodbye!", "See you later!", "Take care!"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "That's helpful"],
+      "responses": ["You're welcome!", "Anytime!", "Glad I could help!"]
+    },
+    {
+      "tag": "college_info",
+      "patterns": ["Tell me about Texas College", "Information about Texas College", "College details"],
+      "responses": ["Texas College is a fictional college chatbot demo.", "Texas College offers various courses and programs."]
+    }
+  ]
+}
